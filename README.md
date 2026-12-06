@@ -129,5 +129,4 @@ To verify the functionality of the 8-bit Microcontroller, four test programs wer
 ## Tools Used
 
 - Xilinx Vivado (RTL Coding)
-- QuestaSim (Simulation Waveforms)
 - GitHub
